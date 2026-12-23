@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "snapshot_date": "2026-12-22",
+    "invoice_header_records": 50000,
+    "line_item_records": 150000,
+    "note": "Raw source files are analyzed without cleaning or modifying records."
+  },
+  "missing_value_percentages": {
+    "invoices": {
+      "invoice_id": 0.0,
+      "vendor_id": 1.01,
+      "invoice_date": 0.0,
+      "due_date": 0.0,
+      "currency": 0.0,
+      "subtotal": 0.0,
+      "tax_rate": 0.0,
+      "tax_amount": 0.29,
+      "total_amount": 0.36,
+      "payment_status": 0.0
+    },
+    "line_items": {
+      "line_item_id": 0.0,
+      "invoice_id": 0.0,
+      "product_name": 0.0,
+      "quantity": 0.1,
+      "unit_price": 0.12,
+      "line_total": 0.0867
+    }
+  },
+  "duplicate_invoice_ids_beyond_first": 250,
+  "unique_vendor_count_after_trimming": 1200,
+  "currency_distribution_as_received": {
+    "USD": 17080,
+    "PKR": 10795,
+    "EUR": 7101,
+    "GBP": 6929,
+    "AED": 4501,
+    "CAD": 3039,
+    "usd": 113,
+    " USD ": 83,
+    "pkr": 72,
+    "gbp": 53,
+    "eur": 51,
+    " PKR ": 37,
+    "aed": 33,
+    " EUR ": 31,
+    " GBP ": 27,
+    " AED ": 21,
+    "cad": 18,
+    " CAD ": 16
+  },
+  "currency_distribution_normalized_uppercase_trimmed": {
+    "USD": 17276,
+    "PKR": 10904,
+    "EUR": 7183,
+    "GBP": 7009,
+    "AED": 4555,
+    "CAD": 3073
+  },
+  "tax_rate_distribution_as_received": {
+    "0.0": 14296,
+    "0.05": 10624,
+    "0.1": 6700,
+    "0.2": 4699,
+    "0.08": 4217,
+    "0.18": 2738,
+    "0.15": 2712,
+    "0.17": 2700,
+    "0.13": 1019,
+    "-999.0": 160,
+    "18.0": 49,
+    "5.0": 45,
+    "1.25": 41
+  },
+  "total_amount_quantiles_pooled": {
+    "p01": 12.67,
+    "p05": 41.31,
+    "p50": 804.35,
+    "p95": 371715.88,
+    "p99": 1071535.15
+  },
+  "total_amount_quantiles_by_normalized_currency": {
+    "AED": {
+      "p01": 35.65,
+      "p05": 106.11,
+      "p50": 1413.72,
+      "p95": 11971.87,
+      "p99": 22394.04
+    },
+    "CAD": {
+      "p01": 14.13,
+      "p05": 39.96,
+      "p50": 565.13,
+      "p95": 4771.34,
+      "p99": 9681.58
+    },
+    "EUR": {
+      "p01": 9.4,
+      "p05": 27.99,
+      "p50": 379.8,
+      "p95": 2994.19,
+      "p99": 6440.05
+    },
+    "GBP": {
+      "p01": 7.6,
+      "p05": 23.37,
+      "p50": 316.14,
+      "p95": 2580.23,
+      "p99": 5038.29
+    },
+    "PKR": {
+      "p01": 3670.14,
+      "p05": 11187.01,
+      "p50": 138207.51,
+      "p95": 1016787.97,
+      "p99": 2179820.84
+    },
+    "USD": {
+      "p01": 10.82,
+      "p05": 34.86,
+      "p50": 459.3,
+      "p95": 3510.77,
+      "p99": 7324.36
+    }
+  },
+  "data_quality_issue_counts": {
+    "duplicate_invoice_ids_beyond_first": 250,
+    "missing_vendor_ids": 505,
+    "unique_vendors_after_trim_excluding_missing": 1200,
+    "future_invoice_dates_after_2026_12_22": 195,
+    "invalid_tax_rates_outside_0_to_1": 295,
+    "negative_quantities": 460,
+    "nonpositive_or_nonwhole_quantities": 460,
+    "negative_unit_prices": 210,
+    "orphan_line_items_without_matching_invoice": 240,
+    "invalid_invoice_dates": 0,
+    "invalid_due_dates": 0
+  },
+  "arithmetic_validation": {
+    "missing_inputs": {
+      "invoice_tax_calculation": 145,
+      "invoice_total_calculation": 325,
+      "line_total_calculation": 460
+    },
+    "mismatches_over_0_01": {
+      "tax_amount": 295,
+      "invoice_total": 435,
+      "line_total": 1250
+    }
+  }
+}
